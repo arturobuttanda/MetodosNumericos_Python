@@ -1,0 +1,1 @@
+"""Inicialización del submódulo ecuaciones."""
